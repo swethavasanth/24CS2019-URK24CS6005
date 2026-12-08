@@ -1,5 +1,3 @@
-
-
 \# Git Essentials - Experiment 1
 
 
@@ -55,4 +53,22 @@ To understand and implement Git version control operations by creating a GitHub 
 Git version control operations were successfully performed using Git and GitHub.
 
 
+
+\## Feature Update
+
+
+
+This section was added using the feature-update branch.
+
+
+
+\### New Features
+
+\- Created a separate Git branch.
+
+\- Modified the README file.
+
+\- Practiced Git diff operations.
+
+\- Learned branch management and merging.
 
